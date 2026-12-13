@@ -1,0 +1,48 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# IDE & Editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+
+# Compiled objects, libraries & binaries (shipped via GitHub Releases)
+*.obj
+*.o
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+*.dll
+*.exe
+*.out
+
+# Logs, dumps & temporary files
+*.log
+*.dmp
+*.tmp
+*.bak
+
+# Personal runtime configuration
+config_save.json
+config_save.json.tmp
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
